@@ -140,6 +140,7 @@ const defaultData = {
     { id: 'c6', title: 'Cybersecurity Fundamentals', issuer: 'IBM SkillsBuild', icon: '🔒', color: '#10b981', file: '/secure_docs/IBM_SkillsBuild_Cybersecurity_Fundamentals.pdf' },
     { id: 'c7', title: 'Certificate of Merit: SkillUp Hackathon 2026 (Top 3 Regional Finale)', issuer: 'SkillUp & IBM SkillsBuild', icon: '🏆', color: '#f59e0b', file: '/secure_docs/SkillUp_Certificate_of_Merit.pdf' },
     { id: 'c8', title: 'Certificate of Excellence: SkillUp Hackathon 2026 (Regional Finalist)', issuer: 'SkillUp & IBM SkillsBuild', icon: '🥇', color: '#ec4899', file: '/secure_docs/SkillUp_Certificate_of_Excellence.pdf' },
+    { id: 'c9', title: 'Certified Cyber Security Analyst (C3SA)', issuer: 'CyberWarfare Labs', icon: '🛡️', color: '#22d3ee', file: '/secure_docs/C3SA_Certificate.pdf' },
   ],
   hackathon: {
     title: 'IBM Regional Hackathon 2026',
@@ -160,7 +161,7 @@ const defaultData = {
     ],
   },
   achievements: [
-    { id: 'a1', number: 8, suffix: '+', label: 'Certifications', color: '#8b5cf6' },
+    { id: 'a1', number: 9, suffix: '+', label: 'Certifications', color: '#8b5cf6' },
     { id: 'a2', number: 5, suffix: '+', label: 'Security Projects', color: '#22d3ee' },
     { id: 'a3', number: 0, suffix: '', label: 'Cybersecurity Student', color: '#ec4899', isText: true },
     { id: 'a4', number: 0, suffix: '', label: 'Linux Enthusiast', color: '#f59e0b', isText: true },
