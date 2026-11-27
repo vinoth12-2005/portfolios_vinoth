@@ -8,6 +8,7 @@ const links = [
   { name: 'Skills',   href: '#skills' },
   { name: 'Projects', href: '#projects' },
   { name: 'Certs',    href: '#certifications' },
+  { name: 'Hackathon', href: '#hackathon' },
   { name: 'Threat Lab', href: '#threatlab' },
   { name: 'Contact',  href: '#contact' },
 ];

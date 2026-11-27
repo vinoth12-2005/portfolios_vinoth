@@ -11,6 +11,7 @@ import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Certifications from './components/Certifications';
 import Achievements from './components/Achievements';
+import Hackathon from './components/Hackathon';
 import ThreatLab from './components/ThreatLab';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -39,6 +40,7 @@ function App() {
           <Projects />
           <Certifications />
           <Achievements />
+          <Hackathon />
           <ThreatLab />
           <Contact />
           <Footer />

@@ -57,7 +57,7 @@ export default function Resume() {
               </div>
               <div className="mt-8 pt-4 border-t border-cyber-green/10">
                 <div className="flex flex-wrap gap-6 text-xs font-mono text-cyber-green/40">
-                  <span>FORMAT: PDF</span><span>STATUS: Latest Version</span><span>UPDATED: 2024</span>
+                  <span>FORMAT: PDF</span><span>STATUS: Latest Version</span><span>UPDATED: 2026</span>
                 </div>
               </div>
             </div>
